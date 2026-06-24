@@ -1,0 +1,38 @@
+.stApp{
+background:#1E3A8A !important;
+}
+
+[data-testid="stAppViewContainer"]{
+background:#1E3A8A !important;
+}
+
+.main-title{
+color:white;
+font-size:90px;
+font-weight:800;
+line-height:1.1;
+}
+
+.subtitle{
+color:white;
+font-size:18px;
+font-weight:600;
+letter-spacing:1px;
+}
+
+.stButton button{
+background:white;
+color:#1E3A8A;
+border-radius:50px;
+font-size:20px;
+font-weight:bold;
+padding:12px 35px;
+}
+
+#MainMenu{
+visibility:hidden;
+}
+
+footer{
+visibility:hidden;
+}
